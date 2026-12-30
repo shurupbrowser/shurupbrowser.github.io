@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shurupov — вкрути себе нормальный интернет</title>
+<meta name="description" content="Браузер для Windows 10 и 11: YouTube и Discord без отдельного VPN, реклама режется сразу, 51 тема оформления.">
+<meta name="theme-color" content="#060405">
+<link rel="canonical" href="https://shurupbrowser.github.io/">
+<meta name="keywords" content="браузер, обход блокировок, YouTube, Discord, zapret, ByeDPI, WARP, Windows, блокировщик рекламы, Chromium">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shurupov">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Shurupov — вкрути себе нормальный интернет">
+<meta property="og:description" content="Браузер для Windows 10 и 11: YouTube и Discord без отдельного VPN, реклама режется сразу, 51 тема оформления.">
+<meta property="og:url" content="https://shurupbrowser.github.io/">
+<meta property="og:image" content="https://shurupbrowser.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shurupov — вкрути себе нормальный интернет">
+<meta name="twitter:description" content="YouTube и Discord без отдельного VPN, реклама режется сразу, 51 тема.">
+<meta name="twitter:image" content="https://shurupbrowser.github.io/og.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Shurupov", "applicationCategory": "BrowserApplication", "operatingSystem": "Windows 10, Windows 11", "inLanguage": "ru", "description": "Браузер для Windows: YouTube и Discord без отдельного VPN, встроенная блокировка рекламы, 51 тема оформления.", "url": "https://shurupbrowser.github.io/", "image": "https://shurupbrowser.github.io/og.jpg", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="drop" aria-hidden="true"><i></i><b></b></div>
+
+<header id="bar" class="bar">
+  <a class="brand" href="#top" aria-label="Shurupov"><img src="logo.png" alt="" width="32" height="32"><span>shurupov</span></a>
+  <nav class="nav" id="nav" aria-label="Разделы">
+    <a href="#bypass">Блокировки</a>
+    <a href="#look">Окно</a>
+    <a href="#menu">Меню</a>
+    <a href="#country">Страны</a>
+    <a href="#themes">Темы</a>
+    <a href="#clip">Клип</a>
+    <a href="#faq">Вопросы</a>
+  </nav>
+  <a class="btn sm" href="#download" data-go>Скачать</a>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menuSheet"><i></i><i></i></button>
+</header>
+<div class="sheet" id="menuSheet" hidden>
+  <a href="#bypass">Блокировки</a><a href="#look">Окно</a><a href="#menu">Меню</a><a href="#country">Страны</a><a href="#themes">Темы</a><a href="#clip">Клип</a><a href="#faq">Вопросы</a>
+  <a class="btn" href="#download">Скачать для Windows</a>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="kick" data-in>Браузер для Windows 10 и 11</p>
+    <div class="hero-grid">
+    <h1 class="mega hero-h"><span class="ln"><span>Вкрути себе <b class="ac">нормальный</b></span></span> <span class="ln"><span>интернет</span></span></h1>
+    <div class="hero-aside">
+    <div class="hero-row">
+      <p class="lead" data-in>YouTube и Discord без отдельного VPN. Реклама режется сразу. Ничего искать и настраивать не нужно.</p>
+      <div class="cta" data-in>
+        <a class="btn lg" href="#download" data-download>Скачать Shurupov</a>
+        <button class="btn ghost lg" type="button" data-video><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>Ролик, 38 секунд</button>
+      </div>
+    </div>
+    <div class="dots-row" data-in>
+      <span>Покрась браузер</span>
+      <div class="dots" id="heroDots" role="group" aria-label="Тема оформления"></div>
+    </div>
+  
+    </div>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="win" id="heroWin">
+      <picture><source media="(max-width:699px)" srcset="shots/win-rage-s.webp"><img id="heroA" class="shot on" src="shots/win-rage.webp" width="3792" height="2559" alt="Окно Shurupov с новой вкладкой в теме «Ярость»: индикаторы YouTube, Видео, Instagram и TikTok, поиск, избранное"></picture>
+      <img id="heroB" class="shot" alt="" aria-hidden="true" width="3792" height="2559">
+    </div>
+  </div>
+  <div class="drips" aria-hidden="true" id="drips1"></div>
+</section>
+
+<!-- ============ THEME MARQUEE ============ -->
+<section class="marq" aria-label="51 тема оформления">
+  <div class="mrow" id="m1"></div>
+  <div class="mrow rev" id="m2"></div>
+</section>
+
+<!-- ============ BLOCKED / OPEN ============ -->
+<section class="sec" id="blocked">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick" data-in>Сайт заблокирован?</p>
+      <h2 class="mega sm">Уже <span class="ac">нет.</span></h2>
+      <p class="sub" data-in>Слева обычный браузер, справа Shurupov. Потяни ручку.</p>
+    </div>
+    <div class="ba" id="ba" data-in>
+      <div class="pane ok" data-s="load">
+        <picture><source media="(max-width:699px)" srcset="shots/win-yt-s.webp"><img src="shots/win-yt.webp" alt="Shurupov: youtube.com открылся сразу, канал YouTube с видео" width="3792" height="2559" loading="lazy"></picture>
+        <i class="okbar" aria-hidden="true"></i>
+        <span class="okbadge" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Открылось сразу</span>
+        <span class="tag r">Shurupov</span>
+      </div>
+      <div class="pane bad" data-s="load">
+        <div class="oldwin">
+          <div class="oldtabs"><span><i></i>youtube.com<b>×</b></span></div>
+          <div class="oldbar"><span>‹</span><span>›</span><span>↻</span><em>youtube.com</em></div>
+          <div class="oldpage">
+            <div class="ld">
+              <div class="spin" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <h3>Ждём ответа youtube.com…</h3>
+              <p class="slow">Это занимает слишком долго</p>
+            </div>
+            <div class="er">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#9aa0a6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.4v.1"/></svg>
+              <h3>Доступ ограничен</h3>
+              <p>Не удаётся получить доступ к сайту. Соединение сброшено.</p>
+              <code>ERR_CONNECTION_RESET</code>
+            </div>
+          </div>
+        </div>
+        <span class="tag l">Обычный браузер</span>
+      </div>
+      <button class="knob" id="knob" role="slider" aria-label="Сравнение: обычный браузер и Shurupov" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BYPASS ============ -->
+<section class="sec alt" id="bypass">
+  <div class="wrap split">
+    <div class="head">
+      <p class="kick" data-in>Обход</p>
+      <h2 class="mega sm">Пять путей. <span class="ac">Не прошёл</span> один — берёт следующий</h2>
+      <p class="sub" data-in>zapret, ByeDPI, WARP, MASQUE и запасные серверы. Всё внутри браузера, отдельный VPN не нужен.</p>
+      <ul class="facts" data-in>
+        <li><b>uBlock Origin</b> и <b>SponsorBlock</b> стоят с первого запуска: баннеры и вставки в роликах пропускаются.</li>
+        <li>Отчёты о сбоях и фоновые пинги выключены, чужие cookie запрещены, метки слежки в ссылках срезаются.</li>
+      </ul>
+    </div>
+    <div class="pipe" id="pipe" data-in>
+      <div class="rail"><i></i></div>
+      <div class="pk" id="pk"></div>
+      <ol class="nodes">
+        <li data-n="1"><i></i><b>zapret</b><small>не прошёл</small></li>
+        <li data-n="2"><i></i><b>ByeDPI</b><small>не прошёл</small></li>
+        <li data-n="3"><i></i><b>WARP</b><small>открыто</small></li>
+        <li data-n="4"><i></i><b>MASQUE</b><small>в запасе</small></li>
+        <li data-n="5"><i></i><b>Серверы</b><small>в запасе</small></li>
+      </ol>
+      <div class="pipe-out" id="pipeOut" aria-live="polite"><span class="led"></span><span id="pipeTxt">Проверяю пути</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NUMBERS ============ -->
+<section class="nums" aria-label="В цифрах">
+  <div class="wrap">
+    <div class="num" data-in><b><span data-count="5">5</span></b><span>путей обхода</span></div>
+    <div class="num" data-in><b><span data-count="51">51</span></b><span>тема оформления</span></div>
+    <div class="num" data-in><b>0,4–0,5<small> с</small></b><span>от клика до окна</span></div>
+    <div class="num" data-in><b>165<small> МБ</small></b><span>один файл, всё внутри</span></div>
+  </div>
+</section>
+
+<!-- ============ LOOK CLOSER ============ -->
+<section class="sec" id="look">
+  <div class="wrap">
+    <div class="head center">
+      <p class="kick" data-in>Окно</p>
+      <h2 class="mega sm">Это не макет.<br>Это <span class="ac">настоящий</span> снимок</h2>
+      <p class="sub" data-in>Наведи лупу и разгляди. Точки на окне подписаны.</p>
+    </div>
+    <div class="lens" id="lens" data-in>
+      <picture><source media="(max-width:699px)" srcset="shots/win-neon-s.webp"><img src="shots/win-neon.webp" width="3792" height="2559" alt="Новая вкладка Shurupov в теме «Неон»" loading="lazy"></picture>
+      <div class="ball" id="ball" aria-hidden="true"></div>
+      <button class="hs" data-i="0" style="--x:74.4%;--y:15.3%" aria-label="Индикаторы"><i></i></button>
+      <button class="hs" data-i="1" style="--x:50.1%;--y:42.1%" aria-label="Часы"><i></i></button>
+      <button class="hs" data-i="2" style="--x:36%;--y:61.5%" aria-label="Поиск"><i></i></button>
+      <button class="hs" data-i="3" style="--x:49.9%;--y:84.8%" aria-label="Избранное"><i></i></button>
+      <button class="hs" data-i="4" style="--x:86.7%;--y:7.7%" aria-label="Меню"><i></i></button>
+    </div>
+    <div class="tips" id="tips" data-in>
+      <article data-i="0"><h3>Индикаторы</h3><p>На новой вкладке видно, какие сервисы открываются и за сколько миллисекунд.</p></article>
+      <article data-i="1"><h3>Часы</h3><p>Шрифт, цвет и размер часов настраиваются под себя.</p></article>
+      <article data-i="2"><h3>Поиск</h3><p>Google, Яндекс, DuckDuckGo и YouTube переключаются прямо в строке.</p></article>
+      <article data-i="3"><h3>Избранное</h3><p>Свои сайты под рукой на каждой новой вкладке.</p></article>
+      <article data-i="4"><h3>Меню</h3><p>Обход, инструменты и выбор страны открываются отсюда.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="sec alt" id="menu">
+  <div class="wrap split rev">
+    <div class="popwrap" data-in>
+      <div class="pop" id="pop">
+        <img src="shots/popup.webp" width="984" height="1740" alt="Меню Shurupov: статус обхода, вкладка, окно, инкогнито, Почини сайт, Мошенники?, Сколько сижу, масштаб, язык, сон вкладок, страна TikTok" loading="lazy">
+        <i class="phl" id="phl"></i>
+      </div>
+    </div>
+    <div class="head">
+      <p class="kick" data-in>Меню</p>
+      <h2 class="mega sm">Всё нужное — <span class="ac">в один клик</span></h2>
+      <ul class="mlist" id="mlist" data-in>
+        <li data-y0="100" data-y1="340" class="on"><b>Статус обхода</b><span>Видно, какие сервисы открываются: YouTube, Видео, Instagram, TikTok, Discord.</span></li>
+        <li data-y0="365" data-y1="500"><b>Вкладка, окно, инкогнито, печать</b><span>Частые действия под рукой, без поиска по меню.</span></li>
+        <li data-y0="535" data-y1="660"><b>Почини сайт · Мошенники? · Сколько сижу</b><span>«Почини сайт», если страница не открывается. «Это мошенники?» проверяет сайт прямо в меню. «Сколько я тут сижу» показывает время на сайтах, и считается оно только на твоём компьютере.</span></li>
+        <li data-y0="685" data-y1="890"><b>Масштаб и язык</b><span>Масштаб страницы и язык меняются тут же, не заходя в настройки.</span></li>
+        <li data-y0="900" data-y1="985"><b>Сон вкладок</b><span>Неактивные вкладки засыпают сами. Через сколько, выбираешь в меню.</span></li>
+        <li data-y0="1000" data-y1="1065"><b>Страна TikTok</b><span>Страна выбирается прямо здесь.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COUNTRY ============ -->
+<section class="sec" id="country">
+  <div class="wrap">
+    <div class="head center">
+      <p class="kick" data-in>Страны и серверы</p>
+      <h2 class="mega sm">Выбери, откуда тебя <span class="ac">видит</span> TikTok</h2>
+      <p class="sub" data-in>Лента подстроится. Instagram браузер ведёт самым быстрым путём, а для ИИ-сайтов страну можно выбрать отдельно.</p>
+    </div>
+    <div class="globe" id="globe" data-in>
+      <img src="shots/country.webp" width="3300" height="2010" alt="Страница «Страна для TikTok»: список стран с флагами и глобус с дугами соединения" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============ THEMES REEL ============ -->
+<section class="reel" id="themes" aria-label="Темы оформления">
+  <div class="reel-in" id="reelIn">
+    <div class="reel-top">
+      <p class="kick">51 тема. Перекрашивается весь браузер</p>
+      <div class="reel-name" id="reelName" aria-live="polite">Ярость</div>
+    </div>
+    <div class="reel-stage" id="reelStage"></div>
+    <div class="reel-bar"><div class="reel-steps" id="reelSteps"></div><span class="reel-hint" id="reelHint">Листай вниз</span></div>
+  </div>
+</section>
+
+<!-- ============ SETTINGS ============ -->
+<section class="sec alt" id="settings">
+  <div class="wrap split">
+    <div class="head">
+      <p class="kick" data-in>Настройки</p>
+      <h2 class="mega sm">Включай и выключай. <span class="ac">Сразу.</span></h2>
+      <p class="sub" data-in>Перезапуск не нужен. Закладки и история остаются на твоём компьютере.</p>
+    </div>
+    <div class="pan" id="pan" data-in>
+      <div class="pan-in"><img id="panImg" src="shots/settings.webp" width="3300" height="2340" alt="Настройки Shurupov: переключатели функций и плитки тем оформления" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARE ============ -->
+<section class="sec" id="compare">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick" data-in>Сравни сам</p>
+      <h2 class="mega sm">Обычный браузер <span class="mut">и</span> <span class="ac">Shurupov</span></h2>
+    </div>
+    <div class="cmp" data-in>
+      <div class="cr h"><span></span><span>Обычный браузер</span><span class="ac">Shurupov</span></div>
+      <div class="cr"><span>Заблокированные сайты</span><span>нужен отдельный VPN</span><span>обход внутри</span></div>
+      <div class="cr"><span>Реклама</span><span>искать расширение</span><span>режется с первого запуска</span></div>
+      <div class="cr"><span>Вставки спонсоров в роликах</span><span>перематывать руками</span><span>пропускаются сами</span></div>
+      <div class="cr"><span>Оформление</span><span>пара тем</span><span>51 тема и свои часы</span></div>
+      <div class="cr"><span>Настройка после установки</span><span>расширения и VPN вручную</span><span>не нужна</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLIP ============ -->
+<section class="sec clip" id="clip">
+  <div class="wrap">
+    <div class="head">
+      <p class="kick" data-in>Видеоредактор для Windows</p>
+      <h2 class="mega sm">Shurupov <span class="ac">Clip</span></h2>
+      <p class="sub" data-in>Монтаж для TikTok и YouTube, субтитры по речи без интернета, эффекты и экспорт до 4K.</p>
+    </div>
+    <picture><source media="(max-width:699px)" srcset="shots/clip-s.webp"><img class="clip-shot" data-in src="shots/clip.webp" width="1440" height="900" alt="Окно Shurupov Clip: материалы, предпросмотр, настройки кадра и таймлайн" loading="lazy"></picture>
+    <ul class="plans" data-in>
+      <li><h3>Месяц</h3><b>250<small> ₽</small></b><span>на 31 день</span></li>
+      <li><h3>3 месяца</h3><b>500<small> ₽</small></b><span>167 ₽ в месяц</span></li>
+      <li><h3>6 месяцев</h3><b>1000<small> ₽</small></b><span>167 ₽ в месяц</span></li>
+      <li><h3>Год</h3><b>2000<small> ₽</small></b><span>167 ₽ в месяц</span></li>
+    </ul>
+    <div class="clip-get" data-in>
+      <a class="btn lg" href="clip/Shurupov-Clip-Setup.exe" download>Скачать Shurupov Clip</a>
+      <p>15 МБ, Windows 10 и 11. Скачай, создай аккаунт и оплати прямо в программе: картой, а месяц ещё и по QR-коду СБП. Подписка с карты продлевается сама.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec alt" id="faq">
+  <div class="wrap split">
+    <div class="head">
+      <p class="kick" data-in>Вопросы</p>
+      <h2 class="mega sm">Коротко о том, что <span class="ac">спрашивают</span></h2>
+    </div>
+    <div class="faq" id="faqList" data-in>
+      <div class="q"><button aria-expanded="false"><span>Нужно ли что-то настраивать после установки</span><i></i></button><div class="a"><p>Нет. Обход, блокировка рекламы и темы работают с первого запуска.</p></div></div>
+      <div class="q"><button aria-expanded="false"><span>Для каких систем</span><i></i></button><div class="a"><p>Для Windows 10 и 11. На других системах Shurupov не ставится.</p></div></div>
+      <div class="q"><button aria-expanded="false"><span>Что скачивается и сколько</span><i></i></button><div class="a"><p>Один установщик, около 165 МБ. Выбираешь папку, нажимаешь «Вкрутить», и он закрывается сам.</p></div></div>
+      <div class="q"><button aria-expanded="false"><span>Это платно</span><i></i></button><div class="a"><p>Браузер бесплатный. Видеоредактор Shurupov Clip платный: от 250 ₽ за месяц.</p></div></div>
+      <div class="q"><button aria-expanded="false"><span>Как он обновляется</span><i></i></button><div class="a"><p>Сам и тихо, в фоне. После обновления браузер показывает, что нового.</p></div></div>
+      <div class="q"><button aria-expanded="false"><span>Что с закладками и историей</span><i></i></button><div class="a"><p>Остаются на твоём компьютере.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section class="dl" id="download">
+  <div class="drips up" aria-hidden="true" id="drips2"></div>
+  <div class="wrap">
+    <img class="mark" src="shots/logo_on_dark.webp" width="557" height="560" alt="Shurupov" loading="lazy">
+    <h2 class="mega">Вкрути себе <span class="ac">нормальный</span> интернет</h2>
+    <div class="cta c">
+      <a class="btn xl" href="#download" data-download>Скачать для Windows</a>
+    </div>
+    <p class="os-note" hidden>Shurupov ставится только на Windows 10 и 11 — открой эту страницу на компьютере.</p>
+    <ol class="steps">
+      <li><b>1</b><span>Скачай<small>один файл, около 165 МБ</small></span></li>
+      <li><b>2</b><span>Выбери папку<small>и нажми «Вкрутить»</small></span></li>
+      <li><b>3</b><span>Открой браузер<small>установщик закроется сам</small></span></li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="fb">shurupov</span>
+    <p>Браузер для Windows с обходом блокировок и блокировкой рекламы.</p>
+    <nav><a href="#bypass">Блокировки</a><a href="#look">Окно</a><a href="#themes">Темы</a><a href="#compare">Сравнение</a><a href="#clip">Клип</a><a href="#faq">Вопросы</a><a href="#top">Наверх</a></nav>
+  </div>
+</footer>
+
+<dialog id="video" class="vd" aria-label="Ролик о Shurupov">
+  <button class="vx" type="button" aria-label="Закрыть" data-vclose>×</button>
+  <video id="vid" controls playsinline preload="none" poster="v/poster.jpg" data-src="v/promo.mp4"></video>
+</dialog>
+
+<script src="themes.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
